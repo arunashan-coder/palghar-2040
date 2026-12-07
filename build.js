@@ -45,4 +45,5 @@ for (const [k, f] of Object.entries(map)) {
   fs.copyFileSync(path.join(dataDir, f + '.json'), path.join(out, 'data', f + '.json'));
   if (Array.isArray(D[k])) fs.writeFileSync(path.join(out, 'data', f + '.csv'), csv(D[k]));
 }
+fs.copyFileSync(path.join(root,'proposal/JNPA-Palghar-Youth-Skilling-Proposal.html'), path.join(out,'proposal.html'));
 console.log('Built public/index.html', (fs.statSync(path.join(out, 'index.html')).size / 1024).toFixed(0) + ' KB;', Object.keys(map).length, 'datasets;', D.sources.length, 'sources');

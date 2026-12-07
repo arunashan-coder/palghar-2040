@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preparing Palghar's Youth for the Vadhvan Era | Proposal to JNPA | Softlink Academy</title>
+<style>
+:root{
+  --navy:#0E2A47; --navy2:#163B60; --sea:#1F5F8B; --teal:#178A84; --teal-soft:#E4F2F0;
+  --sand:#FAF8F4; --paper:#FFFFFF; --ink:#1C2735; --muted:#5F6B7A; --line:#E6E2DA; --gold:#B8863B; --gold-soft:#F7EFE2;
+  --serif: "Georgia", "Cambria", "Times New Roman", serif;
+  --sans: "Segoe UI", "Helvetica Neue", Arial, system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--sea)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+/* top bar */
+.bar{position:sticky;top:0;z-index:30;background:rgba(250,248,244,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:24px;height:60px}
+.bar .mark{font-family:var(--serif);font-weight:700;color:var(--navy);letter-spacing:.3px;white-space:nowrap}
+.bar nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{font-size:13.5px;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:20px;white-space:nowrap}
+.bar nav a:hover,.bar nav a.on{background:var(--teal-soft);color:var(--teal)}
+.bar button{font:inherit;font-size:13.5px;border:1px solid var(--navy);background:var(--navy);color:#fff;border-radius:20px;padding:6px 16px;cursor:pointer;white-space:nowrap}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--teal);width:0}
+/* hero */
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 60%,#1B4A6E 100%);color:#fff;padding:110px 0 120px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;bottom:-160px;width:520px;height:520px;border-radius:50%;border:1px solid rgba(255,255,255,.08);box-shadow:0 0 0 60px rgba(255,255,255,.025),0 0 0 140px rgba(255,255,255,.02)}
+.eyebrow{text-transform:uppercase;letter-spacing:2.5px;font-size:12.5px;color:#9CC9C4;margin:0 0 22px}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:54px;line-height:1.12;margin:0 0 26px;max-width:820px}
+.hero h1 em{font-style:normal;color:#9CC9C4}
+.hero p.sub{font-size:20px;color:#D5E1EC;max-width:720px;margin:0 0 44px}
+.meta{display:flex;flex-wrap:wrap;gap:40px;font-size:14px;color:#B7C8D8}
+.meta b{display:block;color:#fff;font-weight:600;font-size:15px;margin-bottom:2px}
+/* sections */
+section{padding:110px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--paper)}
+.kicker{font-size:12.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--teal);margin:0 0 14px;font-weight:600}
+h2{font-family:var(--serif);font-weight:400;font-size:38px;line-height:1.2;color:var(--navy);margin:0 0 22px;max-width:780px}
+h3{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--navy);margin:0 0 10px}
+h4{font-size:15px;margin:0 0 6px;color:var(--navy)}
+.lead{font-size:20px;color:var(--muted);max-width:760px;margin:0 0 56px}
+p{margin:0 0 18px}
+.grid{display:grid;gap:28px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:32px}
+section.alt .card{background:var(--sand)}
+.stat b{display:block;font-family:var(--serif);font-size:40px;font-weight:400;color:var(--navy);line-height:1.1;margin-bottom:8px}
+.stat span{font-size:15px;color:var(--muted)}
+.stat small{display:block;font-size:12px;color:#93A0AE;margin-top:10px}
+.quote{font-family:var(--serif);font-size:30px;line-height:1.4;color:var(--navy);border-left:3px solid var(--gold);padding:6px 0 6px 32px;margin:64px 0 0;max-width:860px}
+.note{font-size:14px;color:var(--muted);background:var(--gold-soft);border-radius:12px;padding:18px 22px;margin-top:36px}
+.pill{display:inline-block;font-size:12.5px;padding:3px 12px;border-radius:20px;background:var(--teal-soft);color:var(--teal);margin:0 6px 6px 0}
+.pill.gold{background:var(--gold-soft);color:#8A6326}
+.pill.grey{background:#EEF0F3;color:var(--muted)}
+/* two economies */
+.split{display:grid;grid-template-columns:1fr 1fr;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.split > div{padding:44px}
+.split .w{background:#EEF5F8}.split .e{background:#F6F1E8}
+/* chips & explorer */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.chip{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:10px 20px;border-radius:30px;cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--teal)}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:44px;min-height:280px}
+section.alt .panel{background:var(--sand)}
+.panel .row{display:grid;grid-template-columns:1.2fr 1fr;gap:48px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 28px;margin-top:8px}
+.facts div{border-top:1px solid var(--line);padding-top:12px}
+.facts b{display:block;font-family:var(--serif);font-size:26px;font-weight:400;color:var(--navy)}
+.facts span{font-size:13.5px;color:var(--muted)}
+.bars{margin-top:6px}
+.barrow{display:grid;grid-template-columns:110px 1fr 54px;align-items:center;gap:14px;font-size:14px;margin:10px 0}
+.track{height:8px;background:#EEF0F3;border-radius:6px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--teal);border-radius:6px;transition:width .4s}
+/* opportunity tabs */
+.opps{display:grid;grid-template-columns:300px 1fr;gap:32px}
+.opplist{display:flex;flex-direction:column;gap:8px}
+.opplist button{font:inherit;text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:16px 18px;cursor:pointer;color:var(--ink);transition:.15s}
+.opplist button small{display:block;color:var(--muted);font-size:13px}
+.opplist button.on{border-color:var(--teal);box-shadow:inset 4px 0 0 var(--teal)}
+.opp h3{font-size:28px}
+.opp ul{padding-left:20px;margin:8px 0 18px}.opp li{margin:6px 0}
+.when{display:flex;gap:6px;margin:16px 0 24px}
+.when span{flex:1;text-align:center;font-size:12.5px;padding:8px 4px;border-radius:8px;background:#EEF0F3;color:#93A0AE}
+.when span.on{background:var(--teal);color:#fff}
+/* method */
+.steps{display:flex;gap:0;margin:0 0 36px;position:relative}
+.steps:before{content:"";position:absolute;left:28px;right:28px;top:27px;height:2px;background:var(--line)}
+.step{flex:1;text-align:center;position:relative;cursor:pointer;background:none;border:0;font:inherit;color:var(--muted);padding:0 4px}
+.step i{display:flex;align-items:center;justify-content:center;width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:var(--paper);border:2px solid var(--line);font-style:normal;font-family:var(--serif);font-size:20px;color:var(--navy);transition:.2s}
+.step span{font-size:13.5px;display:block}
+.step.on i{background:var(--navy);border-color:var(--navy);color:#fff}
+.step.on{color:var(--navy);font-weight:600}
+.life{display:flex;flex-wrap:wrap;gap:0;margin:28px 0 8px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.life button{flex:1;min-width:110px;font:inherit;font-size:13.5px;padding:16px 8px;border:0;border-right:1px solid var(--line);background:var(--paper);cursor:pointer;color:var(--ink)}
+.life button:last-child{border-right:0}
+.life button.on{background:var(--teal);color:#fff}
+.lifebox{background:var(--teal-soft);border-radius:14px;padding:26px 30px;margin-top:14px;min-height:108px}
+/* pathway */
+.path{display:flex;flex-wrap:wrap;align-items:stretch;gap:14px;margin-top:10px}
+.path .node{flex:1;min-width:170px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px}
+.path .node small{display:block;color:var(--teal);font-size:12px;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+.path .arrow{align-self:center;color:#B3BCC6;font-size:22px}
+/* hub */
+.hub{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+/* roles table */
+.roles{width:100%;border-collapse:separate;border-spacing:0;font-size:15.5px}
+.roles td{padding:20px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+.roles td:first-child{width:250px;font-family:var(--serif);font-size:19px;color:var(--navy)}
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:20px}
+.road div{padding:26px 22px;border-top:4px solid var(--line);position:relative}
+.road div.g{border-top-color:var(--teal)}
+.road div:before{content:"";position:absolute;top:-10px;left:22px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--teal)}
+.road b{display:block;font-family:var(--serif);font-weight:400;font-size:20px;color:var(--navy)}
+.road small{display:block;color:var(--teal);font-size:12.5px;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+.gate{font-size:13px;color:#8A6326;background:var(--gold-soft);display:inline-block;padding:3px 10px;border-radius:12px;margin-top:10px}
+/* asks */
+.asks{counter-reset:a;display:grid;grid-template-columns:1fr 1fr;gap:20px 36px}
+.asks div{counter-increment:a;padding:26px 0 0 64px;position:relative;border-top:1px solid var(--line)}
+.asks div:before{content:counter(a);position:absolute;left:0;top:22px;font-family:var(--serif);font-size:34px;color:var(--teal)}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;font-family:var(--serif);font-size:21px;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--teal);font-family:var(--sans);font-size:24px;line-height:1}
+details[open] summary:after{content:"\2013"}
+details p{margin:14px 0 0;color:var(--muted);max-width:860px}
+/* footer */
+footer{background:var(--navy);color:#B7C8D8;padding:80px 0 60px;font-size:14px}
+footer h3{color:#fff}
+footer ol{padding-left:20px;columns:2;column-gap:48px}
+footer li{margin:0 0 8px;break-inside:avoid}
+footer a{color:#9CC9C4}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.fade.in{opacity:1;transform:none}
+@media (max-width:900px){
+  body{font-size:16px}.wrap{padding:0 22px}
+  .hero{padding:80px 0}.hero h1{font-size:38px}
+  section{padding:76px 0}h2{font-size:30px}
+  .g2,.g3,.g4,.split,.panel .row,.opps,.hub,.asks{grid-template-columns:1fr}
+  .road{grid-template-columns:1fr}.steps{flex-wrap:wrap;gap:16px}.steps:before{display:none}
+  .bar nav{display:none}footer ol{columns:1}
+}
+@media print{
+  .bar,.chips,.opplist,.steps,.life,#printBtn{display:none!important}
+  body{background:#fff;font-size:12pt}.hero{padding:40px 0;background:var(--navy)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  section{padding:36px 0;break-inside:auto}.card,.panel{break-inside:avoid}
+  .fade{opacity:1;transform:none}.printall .p-only{display:block!important}
+  footer{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.p-only{display:none}
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="wrap">
+  <span class="mark">Palghar 2040</span>
+  <nav id="nav">
+    <a href="#moment">The moment</a><a href="#youth">Palghar's youth</a><a href="#foundation">Building on VPPL</a><a href="#opportunities">Opportunities</a><a href="#pathways">Pathways</a><a href="#method">Methodology</a><a href="#delivery">Delivery</a><a href="#partnership">Partnership</a><a href="#roadmap">Roadmap</a><a href="#outcomes">Outcomes</a><a href="#asks">Requests</a><a href="#faq">Questions</a>
+  </nav>
+  <button id="printBtn" onclick="window.print()">Save as PDF</button>
+  <div class="progress" id="prog"></div>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <p class="eyebrow">A proposal for consideration by the Jawaharlal Nehru Port Authority</p>
+  <h1>Preparing Palghar's youth <em>before</em> the port prepares its workforce.</h1>
+  <p class="sub">A district skilling partnership that complements the Vadhvan Port Skilling Programme by opening the commercial logistics, customs and digital trade careers that a world-scale port creates around it.</p>
+  <div class="meta">
+    <div><b>Submitted by</b>Softlink Academy, an initiative of Softlink Global</div>
+    <div><b>Submitted to</b>Chairperson, JNPA and CMD, VPPL</div>
+    <div><b>Date</b>December 2026</div>
+    <div><b>Status</b>Draft for discussion</div>
+  </div>
+</div></header>
+
+<!-- 1 MOMENT -->
+<section id="moment"><div class="wrap fade">
+  <p class="kicker">01 &nbsp;The moment</p>
+  <h2>Vadhvan will change Palghar's economy. The question is who gets the new jobs.</h2>
+  <p class="lead">India's 13th major port is moving from approval into construction. The jobs it creates will extend far beyond the quay: into freight forwarding desks, customs brokerages, warehouses, container freight stations, transport fleets and the services around them.</p>
+  <div class="grid g4">
+    <div class="card stat"><b>23.2 mn</b><span>TEU ultimate container capacity, among the world's largest ports</span><small>Union Cabinet, June 2024</small></div>
+    <div class="card stat"><b>2030</b><span>Target for Phase 1 operations of about 15 million TEU</span><small>PIB, April 2026</small></div>
+    <div class="card stat"><b>10.14 km</b><span>Offshore breakwater awarded June 2026, with nearshore reclamation under way</span><small>VPPL and contractor disclosures</small></div>
+    <div class="card stat"><b>12 lakh</b><span>Direct and indirect employment opportunities envisaged nationally</span><small>Union Cabinet, June 2024</small></div>
+  </div>
+  <p class="quote">Large port economies have often grown faster than local people could be prepared for them. The years before Vadhvan opens are the window to change that.</p>
+</div></section>
+
+<!-- 2 YOUTH -->
+<section id="youth" class="alt"><div class="wrap fade">
+  <p class="kicker">02 &nbsp;Palghar's youth</p>
+  <h2>One district, two very different starting points.</h2>
+  <p class="lead">Palghar's eight talukas do not need one programme. They need a common method, adapted to where young people actually are.</p>
+  <div class="split">
+    <div class="w"><h3>The western belt</h3><p>Vasai, Palghar and the Boisar-Tarapur industrial corridor hold most of the population, colleges and industry. Here the need is to convert graduates and Class 12 completers into job-ready logistics and trade professionals.</p><span class="pill">Placement-led</span><span class="pill">Commerce graduates</span><span class="pill">Women's cohorts</span></div>
+    <div class="e"><h3>The eastern hinterland</h3><p>Jawhar, Mokhada, Vikramgad and Talasari are over 90% Scheduled Tribe, with literacy near half the population (Census 2011). Here the need is foundation, confidence, language support and a credible route into work.</p><span class="pill gold">Bridge learning</span><span class="pill gold">Residential options</span><span class="pill gold">Marathi-first</span></div>
+  </div>
+
+  <h3 style="margin-top:72px">Explore by taluka</h3>
+  <p style="color:var(--muted)">Census 2011 figures as published by the Collector's Office, Palghar. Select a taluka.</p>
+  <div class="chips" id="tchips"></div>
+  <div class="panel" id="tpanel"></div>
+</div></section>
+
+<!-- 3 FOUNDATION -->
+<section id="foundation"><div class="wrap fade">
+  <p class="kicker">03 &nbsp;Building on what VPPL has started</p>
+  <h2>A strong foundation already exists. This proposal adds what it does not yet cover.</h2>
+  <p class="lead">VPPL's Vadhvan Port Skilling Programme, with the Government of Maharashtra, DVET, MSSDS, Gateway Terminals India and DG Shipping institutes, has trained over 7,000 young people across 24 programmes. We propose to strengthen it, not to run alongside it.</p>
+  <div class="grid g2">
+    <div class="card"><h4>Already well served by VPPL and its partners</h4>
+      <p style="margin-top:14px"><span class="pill grey">Container terminal operations</span><span class="pill grey">Health, safety, security and environment</span><span class="pill grey">Welding and fitter fabrication</span><span class="pill grey">Assistant electrician</span><span class="pill grey">Digital literacy</span><span class="pill grey">Seafaring (GP Rating)</span></p>
+      <p style="font-size:15px;color:var(--muted);margin:10px 0 0">These remain with VPPL, GTI, DVET ITIs and DG Shipping institutes.</p></div>
+    <div class="card" style="border-color:var(--teal)"><h4>The gap Softlink Academy proposes to fill</h4>
+      <p style="margin-top:14px"><span class="pill">Freight forwarding operations</span><span class="pill">Customs and EXIM documentation</span><span class="pill">Warehouse, CFS and ICD systems</span><span class="pill">Transport and fleet coordination</span><span class="pill">Trade compliance</span><span class="pill">Logistics data and AI-assisted operations</span></p>
+      <p style="font-size:15px;color:var(--muted);margin:10px 0 0">No district programme was identified in these areas during our desk research. A field audit will confirm this.</p></div>
+  </div>
+  <p class="note">These commercial roles have one further advantage: they exist today across the Mumbai region's logistics industry. Young people trained now can begin working years before the port opens, and carry that experience into Vadhvan's ecosystem as it grows.</p>
+</div></section>
+
+<!-- 4 OPPORTUNITIES -->
+<section id="opportunities" class="alt"><div class="wrap fade">
+  <p class="kicker">04 &nbsp;Opportunity areas</p>
+  <h2>Where Palghar's young people can find careers in a port-led economy.</h2>
+  <p class="lead">Nine skilling areas, each matched to the roles it leads to, the young people it suits, the talukas where it fits best and when demand is expected to build.</p>
+  <div class="opps"><div class="opplist" id="opplist"></div><div class="panel opp" id="opp"></div></div>
+</div></section>
+
+<!-- 5 PATHWAYS -->
+<section id="pathways"><div class="wrap fade">
+  <p class="kicker">05 &nbsp;Career pathways</p>
+  <h2>A clear route for every young person, whatever their starting point.</h2>
+  <p class="lead">Select a starting profile to see the pathway the Academy would offer.</p>
+  <div class="chips" id="pchips"></div>
+  <div class="panel" id="ppanel"></div>
+</div></section>
+
+<!-- 6 METHOD -->
+<section id="method" class="alt"><div class="wrap fade">
+  <p class="kicker">06 &nbsp;The Softlink Academy methodology</p>
+  <h2>Learning the trade the way the trade actually works.</h2>
+  <p class="lead">Most logistics education is taught as theory. Softlink Academy's method puts learners inside the same operational workflows that freight forwarders and customs brokers use every day, on industry-grade software, from the first week. Eight stages take a young person from mobilisation to a sustained job.</p>
+  <div class="steps" id="steps"></div>
+  <div class="panel" id="stepPanel"></div>
+
+  <h3 style="margin-top:88px">At the heart of it: the shipment lifecycle</h3>
+  <p style="color:var(--muted);max-width:780px">Learners process complete export and import shipments end to end in Logi-Sys and Live Impex training environments, the platforms used across a large part of India's freight forwarding and customs brokerage industry. Select a stage.</p>
+  <div class="life" id="life"></div>
+  <div class="lifebox" id="lifebox"></div>
+
+  <div class="grid g3" style="margin-top:72px">
+    <div class="card"><h4>Simulation, not slides</h4><p style="font-size:15.5px;color:var(--muted);margin:0">Learners handle realistic shipments, documents and exceptions in authorised training environments rather than memorising process charts.</p></div>
+    <div class="card"><h4>Employer-validated curriculum</h4><p style="font-size:15.5px;color:var(--muted);margin:0">Content is reviewed with hiring employers and aligned to Logistics Sector Skill Council job roles under the National Qualifications Framework.</p></div>
+    <div class="card"><h4>Assessed on performance</h4><p style="font-size:15.5px;color:var(--muted);margin:0">Certification rests on completing live tasks to industry standard, not only on written tests.</p></div>
+  </div>
+</div></section>
+
+<!-- 7 DELIVERY -->
+<section id="delivery"><div class="wrap fade">
+  <p class="kicker">07 &nbsp;Delivery model</p>
+  <h2>Delivered through Palghar's own institutions, reaching every taluka.</h2>
+  <p class="lead">No new buildings are needed to begin. The Academy works through existing ITIs, colleges and polytechnics, strengthening their faculty and labs so capability stays in the district.</p>
+  <div class="hub">
+    <svg viewBox="0 0 520 440" width="100%" role="img" aria-label="Hub and spoke delivery model">
+      <g stroke="#C9D3DC" stroke-dasharray="4 5">
+        <line x1="260" y1="220" x2="260" y2="50"/><line x1="260" y1="220" x2="400" y2="95"/><line x1="260" y1="220" x2="455" y2="220"/><line x1="260" y1="220" x2="400" y2="345"/>
+        <line x1="260" y1="220" x2="260" y2="395"/><line x1="260" y1="220" x2="120" y2="345"/><line x1="260" y1="220" x2="65" y2="220"/><line x1="260" y1="220" x2="120" y2="95"/>
+      </g>
+      <circle cx="260" cy="220" r="78" fill="#0E2A47"/>
+      <text x="260" y="212" text-anchor="middle" fill="#fff" font-family="Georgia" font-size="17">Centre of</text>
+      <text x="260" y="234" text-anchor="middle" fill="#fff" font-family="Georgia" font-size="17">Excellence</text>
+      <text x="260" y="256" text-anchor="middle" fill="#9CC9C4" font-size="11.5">Palghar-Boisar belt</text>
+      <g font-size="13" text-anchor="middle">
+        <g><circle cx="260" cy="50" r="34" fill="#E4F2F0"/><text x="260" y="54" fill="#0E2A47">Talasari</text></g>
+        <g><circle cx="400" cy="95" r="38" fill="#178A84"/><text x="400" y="91" fill="#fff">Dahanu</text><text x="400" y="107" fill="#D6EFEC" font-size="10">port-adjacent</text></g>
+        <g><circle cx="455" cy="220" r="34" fill="#E4F2F0"/><text x="455" y="224" fill="#0E2A47">Palghar</text></g>
+        <g><circle cx="400" cy="345" r="38" fill="#178A84"/><text x="400" y="341" fill="#fff">Vasai</text><text x="400" y="357" fill="#D6EFEC" font-size="10">urban cohorts</text></g>
+        <g><circle cx="260" cy="395" r="34" fill="#E4F2F0"/><text x="260" y="399" fill="#0E2A47">Wada</text></g>
+        <g><circle cx="120" cy="345" r="34" fill="#E4F2F0"/><text x="120" y="349" fill="#0E2A47">Vikramgad</text></g>
+        <g><circle cx="65" cy="220" r="38" fill="#178A84"/><text x="65" y="216" fill="#fff">Jawhar</text><text x="65" y="232" fill="#D6EFEC" font-size="10">tribal hub</text></g>
+        <g><circle cx="120" cy="95" r="34" fill="#E4F2F0"/><text x="120" y="99" fill="#0E2A47">Mokhada</text></g>
+      </g>
+    </svg>
+    <div>
+      <h4>Central Centre of Excellence</h4><p style="font-size:15.5px;color:var(--muted)">A logistics and international trade lab in the Palghar-Boisar belt, chosen for rail access, proximity to industry and the port, and existing institutions.</p>
+      <h4>Three anchor satellites</h4><p style="font-size:15.5px;color:var(--muted)">Port-adjacent at ITI Vangaon (Dahanu), a tribal sub-division centre at Jawhar, and urban placement cohorts in Vasai.</p>
+      <h4>Mobile learning lab</h4><p style="font-size:15.5px;color:var(--muted)">Scheduled visits to Mokhada, Vikramgad, Talasari and Wada for awareness, bridge learning and selection.</p>
+      <h4>Train-the-trainer</h4><p style="font-size:15.5px;color:var(--muted);margin:0">ITI and college faculty certified by the Academy to deliver the programme themselves, as in its existing college partnerships.</p>
+      <p style="font-size:13px;color:#93A0AE;margin-top:16px">Conceptual model. Locations to be confirmed through an institution audit.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 8 INCLUSION + PARTNERSHIP -->
+<section id="partnership" class="alt"><div class="wrap fade">
+  <p class="kicker">08 &nbsp;Partnership</p>
+  <h2>A partnership in which each institution does what it does best.</h2>
+  <p class="lead">Working title: the <b>Palghar Port-Led Youth Empowerment and Skill Development Mission</b>, operating as a logistics and trade track within the Vadhvan Port Skilling Programme. The title is a proposal and implies no approval by JNPA.</p>
+  <table class="roles">
+    <tr><td>JNPA and VPPL</td><td>Strategic patronage; integration with the Vadhvan Port Skilling Programme; workforce demand intelligence; port and terminal exposure visits; convening contractors, concessionaires and the port user community.</td></tr>
+    <tr><td>Softlink Academy</td><td>Curriculum and assessment; training environments on Logi-Sys and Live Impex; faculty development and trainer certification; employer mobilisation across its industry network; placement facilitation; learning analytics and outcome tracking.</td></tr>
+    <tr><td>Implementing partner</td><td>A registered not-for-profit skilling organisation for mobilisation, counselling, delivery support and beneficiary care, selected in line with JNPA's applicable guidelines.</td></tr>
+    <tr><td>District administration</td><td>Taluka coordination, community mobilisation, convergence with government schemes, tribal youth outreach through the Integrated Tribal Development Projects.</td></tr>
+    <tr><td>Educational institutions</td><td>Classrooms and labs, student mobilisation, faculty participation, academic integration of electives.</td></tr>
+    <tr><td>Employers</td><td>Pledged vacancies and apprenticeships, curriculum validation, on-the-job training, recruitment.</td></tr>
+  </table>
+
+  <h3 style="margin-top:80px">Our inclusion commitments</h3>
+  <div class="grid g3" style="margin-top:20px">
+    <div class="card"><h4>Women</h4><p style="font-size:15.5px;color:var(--muted);margin:0">At least 40% of those placed. Women-only daytime batches, safe transport, women trainers and documentation roles suited to flexible work.</p></div>
+    <div class="card"><h4>Tribal youth</h4><p style="font-size:15.5px;color:var(--muted);margin:0">At least 40% of those placed. Marathi-first content, Warli-speaking mobilisers, bridge learning and residential options.</p></div>
+    <div class="card"><h4>Coastal communities</h4><p style="font-size:15.5px;color:var(--muted);margin:0">Voluntary, consent-based outreach. Training offered alongside, never in place of, support for fishing and farming livelihoods.</p></div>
+  </div>
+</div></section>
+
+<!-- 9 ROADMAP -->
+<section id="roadmap"><div class="wrap fade">
+  <p class="kicker">09 &nbsp;Roadmap</p>
+  <h2>Start small, prove outcomes, then scale with the port.</h2>
+  <p class="lead">Each phase opens only when the previous one has met agreed criteria, and later phases move with verified port milestones rather than fixed dates.</p>
+  <div class="road">
+    <div class="g"><small>First 90 days</small><b>Validate</b><p style="font-size:14.5px;color:var(--muted)">Employer demand survey, institution audit, youth and household sample, curriculum in Marathi.</p><span class="gate">Gate: go / no-go</span></div>
+    <div class="g"><small>Months 4 to 15</small><b>Pilot</b><p style="font-size:14.5px;color:var(--muted)">300 young people in batches of 30 across Palghar, Dahanu, Vasai and Jawhar, with apprenticeships.</p><span class="gate">Gate: independent evaluation</span></div>
+    <div class="g"><small>Years 2 and 3</small><b>Expand</b><p style="font-size:14.5px;color:var(--muted)">All eight talukas, mobile lab, credit-bearing college electives, entrepreneurship track.</p></div>
+    <div><small>Years 4 and 5</small><b>Align with the port</b><p style="font-size:14.5px;color:var(--muted)">Scale as terminals, CFS and warehousing concessions are awarded and commissioned.</p><span class="gate">Gate: port milestones</span></div>
+    <div><small>Years 6 to 10</small><b>Institutionalise</b><p style="font-size:14.5px;color:var(--muted)">A Regional Centre of Excellence and a model for other port corridors.</p></div>
+  </div>
+</div></section>
+
+<!-- 10 OUTCOMES -->
+<section id="outcomes" class="alt"><div class="wrap fade">
+  <p class="kicker">10 &nbsp;Measuring success</p>
+  <h2>Judged by sustained jobs, not by enrolment.</h2>
+  <p class="lead">National experience shows that training numbers alone say little: under earlier rounds of PMKVY, about 22% of certified candidates were placed. This programme commits to outcomes and to independent verification.</p>
+  <div class="grid g4">
+    <div class="card stat"><b>80%</b><span>Of enrolled youth complete the programme</span></div>
+    <div class="card stat"><b>60%</b><span>Of completers placed within 90 days</span></div>
+    <div class="card stat"><b>70%</b><span>Still in work 12 months after placement</span></div>
+    <div class="card stat"><b>40% / 40%</b><span>Women and tribal youth among those placed</span></div>
+  </div>
+  <div class="grid g2" style="margin-top:28px">
+    <div class="card"><h4>How outcomes are verified</h4><p style="font-size:15.5px;color:var(--muted);margin:0">Anonymised tracking at 3, 6 and 12 months with consent; employer confirmation of employment; third-party evaluation at the end of the pilot; annual public reporting.</p></div>
+    <div class="card"><h4>Safeguards</h4><p style="font-size:15.5px;color:var(--muted);margin:0">Batches start only against pledged vacancies. Beneficiary data is minimised and handled under the Digital Personal Data Protection Act, 2023.</p></div>
+  </div>
+</div></section>
+
+<!-- 11 ASKS -->
+<section id="asks"><div class="wrap fade">
+  <p class="kicker">11 &nbsp;What we respectfully request</p>
+  <h2>Six decisions that would allow work to begin.</h2>
+  <p class="lead">Each request is designed to strengthen the Vadhvan Port Skilling Programme and to keep JNPA in control at every stage.</p>
+  <div class="asks">
+    <div><h4>Endorse a 90-day validation phase</h4><p style="font-size:15.5px;color:var(--muted)">To confirm employer demand, institutions and youth aspirations before any larger commitment.</p></div>
+    <div><h4>Recognise a logistics and trade track</h4><p style="font-size:15.5px;color:var(--muted)">Within the Vadhvan Port Skilling Programme, so there is one programme and one beneficiary registry.</p></div>
+    <div><h4>Share workforce projections</h4><p style="font-size:15.5px;color:var(--muted)">Access to VPPL's Manpower Study Projections Report, so curricula match the port's phased demand.</p></div>
+    <div><h4>Nominate a nodal officer</h4><p style="font-size:15.5px;color:var(--muted)">A single point of coordination with VPPL, the district administration and the Steering Committee.</p></div>
+    <div><h4>Open the port to learners</h4><p style="font-size:15.5px;color:var(--muted)">Exposure visits to JNPA terminals and, in time, Vadhvan, for trainees and faculty.</p></div>
+    <div><h4>Convene employers</h4><p style="font-size:15.5px;color:var(--muted)">Support in bringing contractors, concessionaires and port users to pledge apprenticeships and vacancies.</p></div>
+  </div>
+</div></section>
+
+<!-- 12 FAQ -->
+<section id="faq" class="alt"><div class="wrap fade">
+  <p class="kicker">12 &nbsp;Questions JNPA may ask</p>
+  <h2>Anticipating the decision-maker's questions.</h2>
+  <details><summary>How is this different from the Vadhvan Port Skilling Programme?</summary><p>It is designed to sit inside it. VPPL's partners cover terminal, technical and maritime trades. This track covers the commercial logistics roles of forwarding, customs, warehousing systems, transport and compliance, which no current district programme was found to address.</p></details>
+  <details><summary>Why Softlink Academy?</summary><p>Softlink Global has more than three decades in logistics technology. Its platforms run the daily operations of a large share of India's freight forwarders and customs brokers (company-provided figures: 5,000+ logistics businesses in 50+ countries, to be formally confirmed). The Academy already works with SIES, ISTE, SNDT Women's College, M.V. Mandali's Colleges and employers such as Globelink WW India. That network is the route from training to real jobs.</p></details>
+  <details><summary>Will training be tied to Softlink's software products?</summary><p>No. Training environments are used because they mirror real workflows, but the skills taught (documentation, operations, compliance, data) are transferable across any employer and any system. Training licences create no procurement obligation for JNPA or employers.</p></details>
+  <details><summary>What if the port is delayed?</summary><p>The early phases do not depend on the port opening. The roles exist today across the Mumbai region. Later phases are tied to verified port milestones, so they move with the project.</p></details>
+  <details><summary>Will this push communities away from fishing and farming?</summary><p>No. Participation is voluntary and consent-based. Training is offered alongside support for traditional livelihoods, never as a substitute or as compensation.</p></details>
+  <details><summary>How will JNPA know it is working?</summary><p>Through sustained-employment targets, employer-confirmed placements, an independent evaluation at the end of the pilot, and a decision gate before every expansion.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <h3>About this document</h3>
+  <p>Prepared by Softlink Academy, an initiative of Softlink Global, for the consideration of the Jawaharlal Nehru Port Authority. It is a proposal and research document. It is not an official or endorsed JNPA publication, and it does not use JNPA's marks. Census figures are from 2011, the latest available census. Information is current to 7 December 2026.</p>
+  <h3 style="margin-top:40px">Key sources</h3>
+  <ol>
+    <li><a href="https://www.pmindia.gov.in/en/news_updates/cabinet-approves-development-of-an-all-weather-greenfield-deepdraft-major-port-at-vadhavan-in-maharashtra/" target="_blank" rel="noopener">Union Cabinet approval of Vadhavan Port, June 2024</a></li>
+    <li><a href="https://underlinepic.com/locations/vadhavan-port/current-status" target="_blank" rel="noopener">Vadhavan Port status timeline (citing PIB and VPPL releases), Oct 2026</a></li>
+    <li><a href="https://www.jnport.gov.in/uploads/media_center/1/1718/VPPL_PR_-_Skill_Development_Review_Meeting_.pdf" target="_blank" rel="noopener">VPPL: Skill Development Review, June 2026</a></li>
+    <li><a href="https://www.maritimegateway.com/vppl-launches-container-terminal-associate-course-for-vadhvan-youth-in-partnership-with-gti/" target="_blank" rel="noopener">VPPL and GTI Container Terminal Associate Course, Nov 2026</a></li>
+    <li><a href="https://www.prnewswire.com/in/news-releases/afcons-awarded-landmark-breakwater-project-for-vadhvan-port-302795176.html" target="_blank" rel="noopener">Afcons: Vadhvan breakwater award, June 2026</a></li>
+    <li><a href="https://palghar.gov.in/about-district/" target="_blank" rel="noopener">Collector's Office, Palghar: district and taluka data</a></li>
+    <li><a href="https://palghar.gov.in/en/industrial-information/" target="_blank" rel="noopener">Collector's Office, Palghar: industrial information</a></li>
+    <li><a href="https://www.business-standard.com/industry/news/only-22-percent-candidates-trained-under-pmkvy-were-placed-126030901079_1.html" target="_blank" rel="noopener">PMKVY placement outcomes, Business Standard, Mar 2026</a></li>
+    <li><a href="https://shipmin.gov.in/sites/default/files/Final%20CSR%20guidelines%20issued%20on%2029%20June%2023.PDF" target="_blank" rel="noopener">MoPSW CSR Guidelines for Major Ports, 2023</a></li>
+    <li><a href="https://aircargoweek.com/softlink-academy-launches-pg-diploma-in-logistics/" target="_blank" rel="noopener">Softlink Academy and SIES PG Diploma in Logistics</a></li>
+    <li><a href="https://www.zawya.com/en/press-release/companies-news/softlink-global-partners-with-iste-to-bring-real-logistics-technology-into-engineering-education-y20yfl0h" target="_blank" rel="noopener">Softlink Global and ISTE partnership</a></li>
+    <li><a href="https://indiaseatradenews.com/?p=153691" target="_blank" rel="noopener">Softlink Academy and M.V. Mandali's Colleges, Sep 2026</a></li>
+  </ol>
+  <p style="margin-top:40px;color:#7F96AE">Contact: Softlink Academy, Softlink Global Pvt. Ltd., Mumbai</p>
+</div></footer>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+
+/* talukas */
+const T=[
+ {n:"Vasai",pop:1343402,st:7.32,lit:76.94,vil:125,ind:2197,txt:"The urbanised Vasai-Virar belt within the Mumbai Metropolitan Region, with the district's largest pool of graduates and the shortest commute to Mumbai's logistics employers.",focus:["Freight forwarding operations","EXIM documentation","Logistics data","Women's cohorts"]},
+ {n:"Palghar",pop:550166,st:30.56,lit:70.49,vil:222,ind:22012,txt:"District headquarters and the Boisar-Tarapur industrial belt, the largest concentration of registered large-industry employment. Proposed site of the Centre of Excellence.",focus:["Warehouse and CFS systems","Industrial logistics","Trade compliance","Apprenticeships"]},
+ {n:"Dahanu",pop:402095,st:69.11,lit:51.15,vil:183,ind:789,txt:"Host taluka of Vadhvan Port, with fishing villages, horticulture and a majority tribal population. Most exposed to change, and most deserving of early, consent-based opportunity.",focus:["Port-adjacent satellite at ITI Vangaon","Transport coordination","Agri and fisheries export logistics","Bridge learning"]},
+ {n:"Talasari",pop:154818,st:90.61,lit:47.33,vil:46,ind:805,txt:"A tribal border taluka on NH-48 near the Gujarat industrial belt, where many families speak Warli at home.",focus:["Warehouse operations","Transport roles on NH-48","Warli-speaking mobilisers","Bridge learning"]},
+ {n:"Wada",pop:178370,st:57.02,lit:63.15,vil:170,ind:9194,txt:"An inland industrial taluka with steel and metal units and links to the Bhiwandi warehousing belt.",focus:["Inventory and warehouse systems","Industrial logistics","Apprenticeships with local units"]},
+ {n:"Vikramgad",pop:137625,st:91.82,lit:53.60,vil:94,ind:0,txt:"A remote tribal taluka and home to the district's government polytechnic, a natural base for diploma-level learners.",focus:["Diploma-holder supervisory tracks","Mobile lab","Residential batches"]},
+ {n:"Jawhar",pop:140187,st:91.64,lit:47.88,vil:109,ind:0,txt:"Hilly, tribal and the sub-divisional centre for Jawhar and Mokhada, with an Integrated Tribal Development Project office. Proposed tribal satellite.",focus:["Tribal satellite centre","Bridge and confidence building","Residential cohorts","Remote documentation roles"]},
+ {n:"Mokhada",pop:83453,st:92.08,lit:46.54,vil:59,ind:0,txt:"The most remote taluka, about 90 km from district headquarters, with the highest tribal share and the lowest literacy in the district.",focus:["Career awareness in ashram schools","Mobile lab","Residential pathways"]}
+];
+const maxPop=Math.max(...T.map(t=>t.pop));
+function tShow(i){
+  const t=T[i];
+  document.querySelectorAll('#tchips .chip').forEach((c,j)=>c.classList.toggle('on',i===j));
+  $('#tpanel').innerHTML=`<div class="row"><div><h3>${t.n}</h3><p style="color:var(--muted)">${t.txt}</p>
+   <h4 style="margin-top:22px">Suggested focus</h4><p>${t.focus.map(f=>`<span class="pill">${f}</span>`).join('')}</p></div>
+   <div><div class="facts">
+    <div><b>${t.pop.toLocaleString('en-IN')}</b><span>Population, Census 2011</span></div>
+    <div><b>${t.vil}</b><span>Villages</span></div>
+    <div><b>${t.ind?t.ind.toLocaleString('en-IN'):'None'}</b><span>Jobs in registered large industries</span></div>
+    <div><b>${t.st}%</b><span>Scheduled Tribe share</span></div></div>
+    <div class="bars" style="margin-top:22px">
+     <div class="barrow"><span>Tribal share</span><div class="track"><i style="width:${t.st}%"></i></div><span>${t.st}%</span></div>
+     <div class="barrow"><span>Literacy</span><div class="track"><i style="width:${t.lit}%;background:var(--sea)"></i></div><span>${t.lit}%</span></div>
+     <div class="barrow"><span>Population</span><div class="track"><i style="width:${t.pop/maxPop*100}%;background:var(--gold)"></i></div><span></span></div>
+    </div></div></div>`;
+}
+$('#tchips').innerHTML=T.map((t,i)=>`<button class="chip" data-i="${i}">${t.n}</button>`).join('');
+$('#tchips').onclick=e=>{if(e.target.dataset.i)tShow(+e.target.dataset.i)};
+tShow(2);
+
+/* opportunities */
+const PH=["Now","Construction","Phase 1 port","Mature port"];
+const O=[
+ {t:"Customs and EXIM documentation",s:"Customs brokers and exporters",roles:["EXIM documentation assistant","Shipping bill and bill of entry support","e-Sanchit and ICEGATE process support"],who:"Class 12 and commerce graduates; strong fit for women",where:["Vasai","Palghar","Dahanu","Jawhar (remote roles)"],when:[1,1,1,1],why:"Every container crossing Vadhvan needs documentation. These desks already exist across the Mumbai region, and much of the work can be done from district offices."},
+ {t:"Freight forwarding operations",s:"Forwarders, NVOCCs, shipping agents",roles:["Sea and air operations executive","Booking and shipment coordination","Freight pricing support","Customer service and tracking"],who:"Graduates of any stream",where:["Vasai","Palghar"],when:[1,1,1,1],why:"The largest employer group in a port's commercial ecosystem, and the core of Softlink's own industry network."},
+ {t:"Warehousing, CFS and ICD operations",s:"Warehouses, container freight stations, inland depots",roles:["Warehouse associate on WMS","Inventory controller","CFS documentation and yard coordination"],who:"Class 10 and 12, ITI holders",where:["Palghar","Wada","Talasari","Dahanu"],when:[1,0,1,1],why:"Port-led warehousing tends to cluster along highways and rail corridors such as NH-48, the Dedicated Freight Corridor and the Vadhvan-Tawa road."},
+ {t:"Transport and port evacuation",s:"Trucking fleets, rail freight, multimodal operators",roles:["Fleet and transport coordinator on TMS","Container movement planner","Last-mile operations"],who:"Class 12, diploma holders",where:["Dahanu","Talasari","Palghar","Wada"],when:[0,1,1,1],why:"A port of Vadhvan's scale moves large volumes inland every day. Coordinating that flow is skilled, digital work."},
+ {t:"Trade compliance and classification",s:"Exporters, importers, brokers",roles:["Trade compliance analyst","HS classification support","Rules of origin and FTA documentation"],who:"Commerce graduates; upskilling for existing workers",where:["Vasai","Palghar"],when:[1,1,1,1],why:"Higher-value roles that serve Palghar's own exporters, whose shipments officials put at over Rs 30,000 crore in the previous year, as well as port users."},
+ {t:"Logistics data and AI-assisted operations",s:"Logistics technology and service providers",roles:["Logistics data assistant","Operations analyst","AI-assisted exception handling"],who:"Engineering, science and diploma graduates",where:["Vasai","Palghar","Vikramgad (diploma)"],when:[1,1,1,1],why:"Automation is reshaping routine desk work. Training young people to work with these tools protects their careers rather than exposing them."},
+ {t:"Port and maritime ecosystem awareness",s:"With VPPL, GTI and DG Shipping institutes",roles:["Port community systems","Terminal and shipping line processes","Pathways into GTI and DG Shipping courses"],who:"All trainees, as a module",where:["All talukas"],when:[1,1,1,1],why:"Helps learners understand how their role connects to the port, and guides those suited to terminal or seafaring careers towards VPPL's partner programmes."},
+ {t:"Agri and fisheries export logistics",s:"Agro-export hub, fishing cooperatives, processors",roles:["Cold chain documentation","Export compliance for perishables","Cooperative logistics coordination"],who:"Youth from farming and fishing households",where:["Dahanu","Palghar","Talasari"],when:[0,1,1,1],why:"Builds on the district's approved International Agro Export Hub at Dapchari, and strengthens traditional livelihoods instead of replacing them."},
+ {t:"Logistics entrepreneurship",s:"Micro-enterprises and self-help groups",roles:["Customs documentation bureau","Transport and packaging services","Local procurement supplier"],who:"Experienced graduates, women's groups, cooperatives",where:["All talukas"],when:[0,1,1,1],why:"Not every young person will seek a job. Some will create them, supported by state and central enterprise schemes."}
+];
+function oShow(i){
+  const o=O[i];
+  document.querySelectorAll('#opplist button').forEach((b,j)=>b.classList.toggle('on',i===j));
+  $('#opp').innerHTML=`<span class="pill gold">${o.s}</span><h3 style="margin-top:12px">${o.t}</h3><p style="color:var(--muted)">${o.why}</p>
+   <div class="when">${PH.map((p,k)=>`<span class="${o.when[k]?'on':''}">${p}</span>`).join('')}</div>
+   <div class="grid g2" style="gap:32px"><div><h4>Roles it leads to</h4><ul>${o.roles.map(r=>`<li>${r}</li>`).join('')}</ul></div>
+   <div><h4>Who it suits</h4><p style="font-size:15.5px">${o.who}</p><h4>Where it fits best</h4><p>${o.where.map(w=>`<span class="pill">${w}</span>`).join('')}</p></div></div>`;
+}
+$('#opplist').innerHTML=O.map((o,i)=>`<button data-i="${i}">${o.t}<small>${o.s}</small></button>`).join('');
+$('#opplist').onclick=e=>{const b=e.target.closest('button');if(b)oShow(+b.dataset.i)};
+oShow(0);
+
+/* pathways */
+const P=[
+ {n:"Class 10 pass",steps:[["Start","Career awareness and selection"],["Bridge","Four weeks: functional English, digital basics, workplace readiness"],["Train","Warehouse and inventory operations on WMS"],["Apprentice","Six to twelve months with a warehouse or CFS"],["Grow","Inventory controller, then shift supervisor"]]},
+ {n:"Class 12 pass",steps:[["Start","Aptitude and interest assessment"],["Train","EXIM documentation or transport coordination"],["Practise","Complete shipment lifecycles in training software"],["Apprentice","With a forwarder, broker or transporter"],["Grow","Operations executive, then team lead"]]},
+ {n:"Commerce graduate",steps:[["Start","Employer-led selection"],["Train","Freight forwarding and customs operations"],["Specialise","Trade compliance, classification or logistics finance"],["Place","Direct placement or apprenticeship"],["Grow","Compliance analyst, branch operations, own documentation bureau"]]},
+ {n:"Engineering or science graduate",steps:[["Start","Technical aptitude screen"],["Train","Logistics systems and operations"],["Specialise","Data, analytics and AI-assisted operations"],["Place","Logistics technology and large service providers"],["Grow","Analyst, solutions and implementation roles"]]},
+ {n:"ITI or diploma holder",steps:[["Start","Recognition of prior learning"],["Train","Warehouse, CFS and fleet systems"],["Add","Port ecosystem awareness module"],["Apprentice","CFS, ICD or transport operator"],["Grow","Supervisor; or route to VPPL's terminal courses"]]},
+ {n:"Woman returning to work",steps:[["Start","Flexible-hours counselling"],["Train","EXIM documentation and logistics billing"],["Practise","Women-only daytime batches"],["Place","Office or hybrid documentation roles"],["Grow","Senior documentation, team lead, entrepreneur"]]},
+ {n:"School dropout",steps:[["Start","Village mobilisation and counselling"],["Bridge","Foundation literacy and numeracy with Jan Shikshan Sansthan"],["Train","Warehouse associate or logistics support"],["Apprentice","With mentor support"],["Grow","Return to formal certification over time"]]},
+ {n:"Aspiring entrepreneur",steps:[["Start","Business idea screening"],["Train","Operations plus enterprise basics"],["Incubate","Mentoring with industry partners"],["Finance","Linkage to enterprise schemes and banks"],["Grow","Documentation bureau, transport or packaging service"]]}
+];
+function pShow(i){
+  document.querySelectorAll('#pchips .chip').forEach((c,j)=>c.classList.toggle('on',i===j));
+  $('#ppanel').innerHTML=`<h3>${P[i].n}</h3><div class="path">${P[i].steps.map((s,k)=>`${k?'<span class="arrow">&rarr;</span>':''}<div class="node"><small>${s[0]}</small>${s[1]}</div>`).join('')}</div>`;
+}
+$('#pchips').innerHTML=P.map((p,i)=>`<button class="chip" data-i="${i}">${p.n}</button>`).join('');
+$('#pchips').onclick=e=>{if(e.target.dataset.i)pShow(+e.target.dataset.i)};
+pShow(2);
+
+/* methodology */
+const M=[
+ ["Discover","Start from real demand",["Survey employers across forwarding, customs, warehousing and transport before any batch is planned","Agree job roles, skills and pay with hiring managers","Secure pledged vacancies and apprenticeships, at least one and a half per seat"],"No batch begins without employer demand behind it."],
+ ["Mobilise","Reach young people where they are",["Village and ward outreach with the district administration, Zilla Parishad and ITDPs","Career awareness in colleges, ITIs and ashram schools","Marathi-first counselling, with Warli-speaking mobilisers in tribal talukas","Transparent selection on aptitude and interest"],"Families understand the opportunity before young people commit to it."],
+ ["Bridge","Build the foundation",["Functional English and business communication","Digital fluency: email, spreadsheets, online portals","Numeracy for commercial work","Workplace conduct and confidence"],"Learners from every background start the core programme on an equal footing."],
+ ["Learn by doing","Simulate the real job",["Process complete export and import shipments in Logi-Sys and Live Impex training environments","Handle real document sets, deadlines and exceptions","Work in teams that mirror a forwarding or brokerage desk","Weekly sessions with practising professionals"],"Graduates arrive able to do the job, not just describe it."],
+ ["Assess","Certify on performance",["Practical assessments on live tasks","Alignment with Logistics Sector Skill Council job roles under the NSQF","Industry certification from Softlink Academy","Portfolio of completed shipments for employers"],"Employers can see exactly what each candidate can do."],
+ ["Apprentice","Learn on the job",["Placement into apprenticeships with pledged employers","Stipend support under the National Apprenticeship Promotion Scheme","Workplace mentors and Academy check-ins"],"The step from classroom to workplace is supported, not left to chance."],
+ ["Place","Secure the job",["Matching across Softlink's network of logistics businesses","Interview preparation and employer days","Local placements prioritised, with hybrid roles for remote talukas"],"Placement draws on the industry relationships Softlink has built over three decades."],
+ ["Track and improve","Stay with each learner",["Consent-based follow-up at 3, 6 and 12 months","Alumni mentors for new batches","Curriculum refreshed with employer feedback every cycle","Independent evaluation and public reporting"],"Success is measured by sustained careers, and the programme keeps learning."]
+];
+function mShow(i){
+  document.querySelectorAll('#steps .step').forEach((s,j)=>s.classList.toggle('on',j<=i));
+  const m=M[i];
+  $('#stepPanel').innerHTML=`<div class="row"><div><p class="kicker" style="margin-bottom:8px">Stage ${i+1} of 8</p><h3>${m[0]}: ${m[1]}</h3><ul style="padding-left:20px">${m[2].map(x=>`<li style="margin:8px 0">${x}</li>`).join('')}</ul></div>
+   <div style="display:flex;align-items:center"><p class="quote" style="margin:0;font-size:22px">${m[3]}</p></div></div>`;
+}
+$('#steps').innerHTML=M.map((m,i)=>`<button class="step" data-i="${i}"><i>${i+1}</i><span>${m[0]}</span></button>`).join('');
+$('#steps').onclick=e=>{const b=e.target.closest('.step');if(b)mShow(+b.dataset.i)};
+mShow(3);
+
+/* lifecycle */
+const L=[
+ ["Enquiry","Receive a customer enquiry, understand cargo, Incoterms and route, and capture it in the CRM."],
+ ["Quotation","Build a rate from carrier tariffs and local charges, and issue a professional quotation."],
+ ["Booking","Book space with the shipping line or airline, and plan container and cargo pickup."],
+ ["Documentation","Prepare invoices, packing lists, bills of lading or air waybills, and supporting certificates."],
+ ["Customs","File shipping bills or bills of entry, upload documents to e-Sanchit, and track clearance through ICEGATE workflows."],
+ ["Transport","Coordinate trucks, rail or CFS movement and track the container to and from the port."],
+ ["Invoicing","Raise customer invoices, reconcile vendor bills and close the job's accounts."],
+ ["Closure","Confirm delivery, archive records, and review the shipment for lessons and exceptions."]
+];
+function lShow(i){document.querySelectorAll('#life button').forEach((b,j)=>b.classList.toggle('on',i===j));$('#lifebox').innerHTML=`<h4>${i+1}. ${L[i][0]}</h4><p style="margin:0">${L[i][1]}</p>`;}
+$('#life').innerHTML=L.map((l,i)=>`<button data-i="${i}">${l[0]}</button>`).join('');
+$('#life').onclick=e=>{if(e.target.dataset.i)lShow(+e.target.dataset.i)};
+lShow(0);
+
+/* scroll effects */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08});
+document.querySelectorAll('.fade').forEach(f=>io.observe(f));
+const links=[...document.querySelectorAll('#nav a')];
+addEventListener('scroll',()=>{
+  const h=document.documentElement;$('#prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+  let cur='';document.querySelectorAll('section').forEach(s=>{if(s.getBoundingClientRect().top<140)cur=s.id});
+  links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
+},{passive:true});
+addEventListener('beforeprint',()=>document.querySelectorAll('.fade').forEach(f=>f.classList.add('in')));
+})();
+</script>
+</body>
+</html>
