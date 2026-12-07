@@ -1,0 +1,7 @@
+{
+  "name": "palghar-2040",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PALGHAR 2040: district economic and human capital intelligence app (Softlink Academy, prepared for JNPA)",
+  "scripts": { "build": "node build.js" }
+}

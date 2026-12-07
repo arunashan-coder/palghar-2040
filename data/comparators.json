@@ -1,0 +1,53 @@
+[
+{
+"id": "C01",
+"port": "JNPA (Uran, Nhava Sheva, Raigad)",
+"finding": "JNPT framed a policy in 2018 to give at least one member of each project-affected family employment at JNPT or terminals, with published PAP lists, and set up the CIDCO-JNPA Multi-Skill Development Centre at Bokadvira under PMKK with All Cargo Logistics.",
+"lesson": "Local preference works best when written into recruitment rules and concession agreements. Families displaced in the 1980s still report unresolved rehabilitation, which shows how long trust deficits last.",
+"outcomeType": "Policy and claimed outcome; no independent evaluation found",
+"sources": [
+"S30",
+"S29",
+"S53"
+]
+},
+{
+"id": "C02",
+"port": "Vizhinjam (Kerala)",
+"finding": "The state minister reported that 56% of the 511 port employees were local (a clause in the concession agreement), with about 280 from fishing communities. Kerala's ASAP Community Skill Park trains lashers, ITV drivers and crane operators, including local women on remotely operated cranes.",
+"lesson": "A contractual local-hiring clause plus a dedicated skill park near the port produced measurable local share. Absolute numbers are small: direct port jobs are hundreds, not lakhs.",
+"outcomeType": "Measured headcount (ministerial statement)",
+"sources": [
+"S31"
+]
+},
+{
+"id": "C03",
+"port": "Mundra and Kutch (Gujarat)",
+"finding": "Adani Skills and Education signed MoUs with Gujarat to transform 11 ITIs in Kutch. Separately, the Gujarat government acknowledged in the assembly that Adani Power, Mundra had not met the 85% local employment requirement.",
+"lesson": "Large skilling announcements do not guarantee local share. Monitoring and enforcement matter as much as training supply.",
+"outcomeType": "Announcement and an official admission of shortfall",
+"sources": [
+"S33",
+"S32"
+]
+},
+{
+"id": "C04",
+"port": "National skilling benchmark (PMKVY)",
+"finding": "Government data reported in 2026 show about 22% of PMKVY 1.0 to 3.0 certified candidates secured jobs; SC and ST placement about 25%.",
+"lesson": "Training volume is not the outcome. The Palghar design must start from employer demand and track sustained employment.",
+"outcomeType": "Government data via news report",
+"sources": [
+"S20"
+]
+},
+{
+"id": "C05",
+"port": "Dhamra, Paradip, Visakhapatnam, Krishnapatnam, Rotterdam, Singapore",
+"finding": "Not researched in this version.",
+"lesson": "Data unavailable: primary research required for v2.",
+"outcomeType": "Gap",
+"sources": []
+}
+]

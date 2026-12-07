@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "note": "All values are illustrative planning assumptions, not measured data or sanctioned budgets. Replace with VPPL Manpower Study figures and employer survey results when available.",
+  "version": "1.0",
+  "date": "2026-12-07"
+ },
+ "demography": {
+  "annualGrowthPct": 2.0,
+  "youthShare15_29": 0.27,
+  "census2011Pop": 2990116,
+  "growth2001_2011Pct": 39.8,
+  "note": "2001-2011 decadal growth (2,138,909 to 2,990,116) was driven by Vasai-Virar urbanisation; default 2.0% a year is a conservative planning assumption. Youth share 27% is an all-India Census 2011 order of magnitude; taluka age tables (C-13) to be extracted."
+ },
+ "employment": {
+  "phase1TEUm": 15,
+  "fullTEUm": 23.2,
+  "phase1Year": 2030,
+  "fullYear": 2040,
+  "directJobsPerMTEU": 400,
+  "indirectMultiplier": 3.0,
+  "inducedMultiplier": 1.0,
+  "constructionPeak": 8000,
+  "constructionStart": 2026,
+  "constructionPeakYear": 2028,
+  "logisticsShareOfIndirect": 0.25,
+  "localCapture": 0.25,
+  "automationDrag": 0.1,
+  "delayYears": 0,
+  "note": "Direct jobs per million TEU, multipliers and construction peak are planning assumptions with wide uncertainty. The Cabinet headline of about 12 lakh direct and indirect opportunities has no published methodology and appears to cover the wider national ecosystem over the long term; it is not used as a district job forecast."
+ },
+ "scenarios": {
+  "conservative": {
+   "delayYears": 2,
+   "directJobsPerMTEU": 300,
+   "indirectMultiplier": 2.0,
+   "localCapture": 0.15,
+   "automationDrag": 0.2
+  },
+  "base": {
+   "delayYears": 0,
+   "directJobsPerMTEU": 400,
+   "indirectMultiplier": 3.0,
+   "localCapture": 0.25,
+   "automationDrag": 0.1
+  },
+  "accelerated": {
+   "delayYears": 0,
+   "directJobsPerMTEU": 500,
+   "indirectMultiplier": 4.5,
+   "localCapture": 0.4,
+   "automationDrag": 0.05
+  }
+ },
+ "finance": {
+  "courseDelivery": 18000,
+  "softwareSeat": 3000,
+  "mobilisation": 2500,
+  "assessment": 1500,
+  "placement": 0.6,
+  "bridgeCourse": 2000,
+  "transportPerMonth": 1500,
+  "stipendPerMonth": 0,
+  "residentialPerMonth": 6000,
+  "residentialShare": 0.15,
+  "months": 4,
+  "labCapexPerCentre": 1500000,
+  "seatsPerCentre": 30,
+  "batchesPerCentrePerYear": 4,
+  "pmPct": 0.1,
+  "mePct": 0.03,
+  "evalLumpSum": 1500000,
+  "contingencyPct": 0.05,
+  "completion": 0.8,
+  "certification": 0.9,
+  "retention12m": 0.7,
+  "startingPay": 15000,
+  "note": "Per-trainee unit costs are indicative for a 4-month non-residential logistics programme in Maharashtra and must be replaced with quotations. Lab capex assumes upgrading an existing 30-seat institutional computer lab (software, hardware refresh, connectivity); a new lab costs more."
+ }
+}

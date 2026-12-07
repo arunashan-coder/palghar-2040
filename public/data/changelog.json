@@ -1,0 +1,11 @@
+[
+ {
+  "date": "2026-12-07",
+  "dataset": "All",
+  "field": "Initial release",
+  "previous": "",
+  "revised": "v1.0",
+  "source": "See sources.json",
+  "reason": "First research build (Core v1)"
+ }
+]
